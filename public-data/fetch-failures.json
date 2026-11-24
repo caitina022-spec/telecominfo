@@ -22,7 +22,7 @@
   {
     "source": "NVIDIA",
     "url": "https://www.nvidia.com/en-us/about-nvidia/newsroom",
-    "error": "HTTP 504"
+    "error": "HTTP 404"
   },
   {
     "source": "AMD",
