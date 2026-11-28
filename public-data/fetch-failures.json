@@ -2,7 +2,7 @@
   {
     "source": "中国移动",
     "url": "https://www.chinamobileltd.com",
-    "error": "fetch failed"
+    "error": "HTTP 403"
   },
   {
     "source": "中国联通",
@@ -18,6 +18,11 @@
     "source": "Zain",
     "url": "https://www.zain.com",
     "error": "HTTP 307"
+  },
+  {
+    "source": "智谱AI",
+    "url": "https://www.zhipuai.cn",
+    "error": "fetch failed"
   },
   {
     "source": "NVIDIA",
@@ -42,11 +47,6 @@
   {
     "source": "Ciena",
     "url": "https://www.ciena.com/about/newsroom",
-    "error": "HTTP 403"
-  },
-  {
-    "source": "GSMA",
-    "url": "https://www.gsma.com/newsroom",
     "error": "HTTP 403"
   }
 ]
