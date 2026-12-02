@@ -20,9 +20,9 @@
     "error": "HTTP 307"
   },
   {
-    "source": "字节跳动火山引擎",
-    "url": "https://www.volcengine.com",
-    "error": "This operation was aborted"
+    "source": "智谱AI",
+    "url": "https://www.zhipuai.cn",
+    "error": "fetch failed"
   },
   {
     "source": "NVIDIA",
@@ -47,6 +47,11 @@
   {
     "source": "Ciena",
     "url": "https://www.ciena.com/about/newsroom",
+    "error": "HTTP 403"
+  },
+  {
+    "source": "GSMA",
+    "url": "https://www.gsma.com/newsroom",
     "error": "HTTP 403"
   }
 ]
