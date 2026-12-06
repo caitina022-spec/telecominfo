@@ -5,7 +5,7 @@
     "category": "AI服务商动态",
     "source": "中国电信",
     "sourceUrl": "https://www.chinatelecom.com.cn",
-    "time": "14:09",
+    "time": "13:56",
     "region": "中国",
     "vendors": [
       "星辰",
@@ -31,7 +31,7 @@
     "category": "全球宏观热点",
     "source": "Orange",
     "sourceUrl": "https://www.orange.com",
-    "time": "14:09",
+    "time": "13:56",
     "region": "全球",
     "vendors": [
       "运营商",
@@ -54,7 +54,7 @@
     "category": "全球宏观热点",
     "source": "Deutsche Telekom",
     "sourceUrl": "https://www.telekom.com/en/investor-relations/share/reasons-to-invest-in-deutsche-telekom-shares",
-    "time": "14:09",
+    "time": "13:56",
     "region": "全球",
     "vendors": [
       "运营商",
@@ -78,7 +78,7 @@
     "category": "全球宏观热点",
     "source": "Telefonica",
     "sourceUrl": "https://www.telefonica.com/es/accionistas-inversores/informacion-financiera/registro-en-organismos-reguladores-extranjeros/",
-    "time": "14:09",
+    "time": "13:56",
     "region": "全球",
     "vendors": [
       "运营商",
@@ -101,7 +101,7 @@
     "category": "运营商动态",
     "source": "SK Telecom",
     "sourceUrl": "https://www.instagram.com/sktelecom/",
-    "time": "14:09",
+    "time": "13:56",
     "region": "全球",
     "vendors": [
       "KT",
@@ -125,7 +125,7 @@
     "category": "舆情和负面信息",
     "source": "KT",
     "sourceUrl": "https://ax.kt.com/",
-    "time": "14:09",
+    "time": "13:56",
     "region": "全球",
     "vendors": [
       "运营商",
@@ -148,7 +148,7 @@
     "category": "全球宏观热点",
     "source": "STC",
     "sourceUrl": "https://www.stc.com.sa/content/stc/sa/en/personal/mobile/packages/mofawtar-prime.html",
-    "time": "14:09",
+    "time": "13:56",
     "region": "全球",
     "vendors": [
       "运营商",
@@ -167,14 +167,15 @@
   },
   {
     "id": "live-ai-model-providers-OpenAI",
-    "title": "OpenAI and Salesforce expand their partnership Company Dec 2, 2026",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography Security Dec 5, 2026",
     "category": "AI服务商动态",
     "source": "OpenAI",
-    "sourceUrl": "https://openai.com/index/expanding-our-salesforce-partnership/",
-    "time": "14:09",
+    "sourceUrl": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+    "time": "13:56",
     "region": "中国",
     "vendors": [
-      "OpenAI"
+      "OpenAI",
+      "Anthropic"
     ],
     "summary": "Stay up to speed on the rapid advancement of AI technology and t。",
     "why": "命中AI服务商动态词表，适合进入系统部每日情报池。",
@@ -194,7 +195,7 @@
     "category": "AI服务商动态",
     "source": "Google AI",
     "sourceUrl": "https://blog.google/products/ads-commerce/",
-    "time": "14:09",
+    "time": "13:56",
     "region": "中国",
     "vendors": [
       "Google",
@@ -214,13 +215,14 @@
   },
   {
     "id": "live-ai-model-providers-Anthropic",
-    "title": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.",
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
     "category": "AI服务商动态",
     "source": "Anthropic",
-    "sourceUrl": "https://www.anthropic.com/news/ipo-close",
-    "time": "14:09",
+    "sourceUrl": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "time": "13:56",
     "region": "中国",
     "vendors": [
+      "OpenAI",
       "Anthropic"
     ],
     "summary": "Anthropic is an AI safety and research company that&#x27;s worki。",
@@ -241,7 +243,7 @@
     "category": "AI服务商动态",
     "source": "Meta AI",
     "sourceUrl": "https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/",
-    "time": "14:09",
+    "time": "13:56",
     "region": "中国",
     "vendors": [
       "Meta",
@@ -265,7 +267,7 @@
     "category": "AI服务商动态",
     "source": "DeepSeek",
     "sourceUrl": "https://api-docs.deepseek.com/zh-cn/guides/search/",
-    "time": "14:09",
+    "time": "13:56",
     "region": "中国",
     "vendors": [
       "DeepSeek"
@@ -289,7 +291,7 @@
     "category": "AI服务商动态",
     "source": "阿里云",
     "sourceUrl": "https://www.alibabacloud.com/ai-assistant?displayMode=widget",
-    "time": "14:09",
+    "time": "13:56",
     "region": "中国",
     "vendors": [
       "通义千问",
@@ -313,7 +315,7 @@
     "category": "AI服务商动态",
     "source": "腾讯云",
     "sourceUrl": "https://cloud.tencent.com",
-    "time": "14:09",
+    "time": "13:56",
     "region": "中国",
     "vendors": [
       "混元",
@@ -338,7 +340,7 @@
     "category": "AI服务商动态",
     "source": "百度智能云",
     "sourceUrl": "https://cloud.baidu.com/product/qianfan_home/model_3.html",
-    "time": "14:09",
+    "time": "13:56",
     "region": "中国",
     "vendors": [
       "文心",
@@ -363,7 +365,7 @@
     "category": "AI服务商动态",
     "source": "月之暗面",
     "sourceUrl": "https://www.kimi.com/en/blog/kimi-k3-1-pro",
-    "time": "14:09",
+    "time": "13:56",
     "region": "中国",
     "vendors": [
       "Kimi",
@@ -387,7 +389,7 @@
     "category": "AI服务商动态",
     "source": "字节跳动火山引擎",
     "sourceUrl": "https://www.volcengine.com/product/DataAgent",
-    "time": "14:09",
+    "time": "13:56",
     "region": "中国",
     "vendors": [
       "豆包",
@@ -412,7 +414,7 @@
     "category": "AI服务商动态",
     "source": "智谱AI",
     "sourceUrl": "https://beian.mps.gov.cn/#/query/webSearch",
-    "time": "14:10",
+    "time": "13:56",
     "region": "中国",
     "vendors": [
       "智谱"
@@ -437,7 +439,7 @@
     "category": "AI产品商品",
     "source": "华为",
     "sourceUrl": "https://www.huawei.com/cn/$%7BlinkFormatter%20(pageLink%20||%20pageUrl)/%7D$",
-    "time": "14:10",
+    "time": "13:56",
     "region": "中国",
     "vendors": [
       "华为",
@@ -460,7 +462,7 @@
     "category": "AI/算力设备商动态",
     "source": "中兴通讯",
     "sourceUrl": "https://www.zte.com.cn/content/zte-site/www-zte-com-cn/global/about/exhibition/mwcs26.html",
-    "time": "14:10",
+    "time": "13:56",
     "region": "中国",
     "vendors": [
       "中兴珠峰",
@@ -485,7 +487,7 @@
     "category": "CT设备商动态",
     "source": "Cisco",
     "sourceUrl": "https://newsroom.cisco.com/c/r/newsroom/en/us/blogs.html",
-    "time": "14:10",
+    "time": "13:56",
     "region": "中国",
     "vendors": [
       "Cisco"
@@ -508,7 +510,7 @@
     "category": "全球宏观热点",
     "source": "工信部",
     "sourceUrl": "https://www.miit.gov.cn/xwfb/gxdt/dfdt/art/2026/art_7c2b5cd14da4416cae0f46647f4e245f.html",
-    "time": "14:10",
+    "time": "13:56",
     "region": "全球",
     "vendors": [
       "工信部"
@@ -530,7 +532,7 @@
     "category": "全球宏观热点",
     "source": "国家数据局",
     "sourceUrl": "https://www.nda.gov.cn",
-    "time": "14:10",
+    "time": "13:56",
     "region": "全球",
     "vendors": [
       "国家数据局"
@@ -552,7 +554,7 @@
     "category": "全球宏观热点",
     "source": "WAIC",
     "sourceUrl": "https://beian.miit.gov.cn/",
-    "time": "14:10",
+    "time": "13:56",
     "region": "全球",
     "vendors": [
       "WAIC"
